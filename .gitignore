@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+solutions/
+solutions_selftest/
+.venv/
+*.log

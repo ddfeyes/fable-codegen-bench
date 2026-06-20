@@ -1,0 +1,15 @@
+[
+ {"id":"calc2","category":"arithmetic","func":"calc","oracle":"differential","n":6000,"timeout":3},
+ {"id":"fraction_to_decimal","category":"arithmetic","func":"fraction_to_decimal","oracle":"differential","n":6000,"timeout":3},
+ {"id":"calc_floor","category":"adversarial_twist","func":"calc","oracle":"differential","n":8000,"timeout":3},
+ {"id":"custom_prec_calc","category":"adversarial_twist","func":"calc","oracle":"differential","n":8000,"timeout":3},
+ {"id":"intervals_halfopen","category":"adversarial_twist","func":"merge","oracle":"differential","n":6000,"timeout":3},
+ {"id":"negabinary","category":"adversarial_twist","func":"to_negabinary","oracle":"differential","n":6000,"timeout":3},
+ {"id":"roman_additive","category":"adversarial_twist","func":"to_roman","oracle":"differential","n":6000,"timeout":3},
+ {"id":"txn_db","category":"stateful","func":"run","oracle":"differential","n":8000,"timeout":5},
+ {"id":"mini_lisp","category":"interpreter","func":"lisp_eval","oracle":"differential_timeout","n":8000,"timeout":3},
+ {"id":"json_parse","category":"parser","func":"parse_json","oracle":"json","n":11000},
+ {"id":"count_inversions","category":"performance","func":"count_inversions","oracle":"perf"},
+ {"id":"sum_subarray_mins","category":"performance","func":"sum_subarray_mins","oracle":"perf"},
+ {"id":"lis_length","category":"performance","func":"lis_length","oracle":"perf"}
+]
